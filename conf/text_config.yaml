@@ -1,0 +1,6 @@
+product_name: "iPhone 15 Pro"
+price: 7999
+category: "手机数码"
+console:
+    enable: true
+    level: INFO

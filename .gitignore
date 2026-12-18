@@ -1,0 +1,24 @@
+# Python / editor
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials and local state
+.env
+.env.*
+!.env.example
+conf/app_config.yaml
+**/*.log
+logs/
+
+# Downloaded artifacts
+docker/embedding/
+docker/elasticsearch/plugins/*.zip
+*.bin
+*.safetensors
+*.gguf
+*.baiduyun.*
